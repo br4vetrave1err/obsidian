@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: jhrjs-hw5dc
+created: 2026-06-23T23:24:21+05:30
